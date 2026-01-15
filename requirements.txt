@@ -1,0 +1,9 @@
+langchain
+langchain-huggingface
+transformers
+sentence-transformers
+huggingface_hub
+pandas
+python-dotenv
+
+streamlit
